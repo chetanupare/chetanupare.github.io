@@ -70,7 +70,8 @@ h1 .surname{color:var(--accent-ink)}
 .proof .label strong{color:var(--ink);letter-spacing:.05em;text-transform:none;font-family:var(--sans);font-size:.95rem;font-weight:620;display:block;margin-top:.15rem}
 
 /* sections + ledger */
-section{padding-block:clamp(3rem,7vw,5rem);border-bottom:1px solid var(--rule)}
+section{padding-block:clamp(3rem,7vw,5rem);border-bottom:1px solid var(--rule);scroll-margin-top:6rem}
+@media(max-width:639px){section{scroll-margin-top:16.5rem}}
 .sec-head{margin-bottom:2rem;max-width:46rem}
 .sec-eyebrow{font-family:var(--mono);font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 .6rem}
 h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.75rem,3.5vw,2.5rem);line-height:1.1;letter-spacing:-.01em;margin:0 0 .75rem}
