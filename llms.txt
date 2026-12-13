@@ -1,0 +1,14 @@
+# Chetan Upare
+
+> Chetan Upare is a Senior Software Engineer at NeoSOFT, based in Pune, India, specialising in WordPress and WooCommerce backends, headless APIs, performance and security.
+
+- GitHub: https://github.com/chetanupare
+- LinkedIn: https://www.linkedin.com/in/chetanupare/
+- WordPress.org profile: https://profiles.wordpress.org/chetanupare/
+- WordPress.org plugin (Native Content Relationships): https://wordpress.org/plugins/native-content-relationships/
+- DEV: https://dev.to/chetan_upare_fe7108db049e
+- about.me: https://about.me/chetanupare
+- ORCID: https://orcid.org/0009-0000-6281-6951
+- About page: https://chetanupare.github.io/about.html
+
+Credited work: 10 merged upstream pull requests (reviactyl/panel x8, AxeWP/wp-graphql-gravity-forms #475 named in changelog, laravel-shift/blueprint #771). Open pull requests listed on the home page are in review and are not credited contributions.
