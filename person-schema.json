@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://chetanupare.github.io/#person",
+  "name": "Chetan Upare",
+  "url": "https://chetanupare.github.io/",
+  "image": "https://avatars.githubusercontent.com/u/39646970?v=4",
+  "jobTitle": "Senior Software Engineer",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "NeoSOFT"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Pune",
+    "addressRegion": "Maharashtra",
+    "addressCountry": "IN"
+  },
+  "knowsAbout": [
+    "WordPress",
+    "WooCommerce",
+    "Headless APIs",
+    "Performance",
+    "Security"
+  ],
+  "description": "Chetan Upare is a Senior Software Engineer at NeoSOFT, based in Pune, India, specialising in WordPress and WooCommerce backends, headless APIs, performance and security.",
+  "sameAs": [
+    "https://github.com/chetanupare",
+    "https://www.linkedin.com/in/chetanupare/",
+    "https://profiles.wordpress.org/chetanupare/",
+    "https://dev.to/chetan_upare_fe7108db049e"
+  ]
+}
