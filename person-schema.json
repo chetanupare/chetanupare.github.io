@@ -8,7 +8,7 @@
   "jobTitle": "Senior Software Engineer",
   "worksFor": {
     "@type": "Organization",
-    "name": "NeoSOFT"
+    "name": "NeoSOFT Technologies"
   },
   "address": {
     "@type": "PostalAddress",
@@ -28,6 +28,8 @@
     "https://github.com/chetanupare",
     "https://www.linkedin.com/in/chetanupare/",
     "https://profiles.wordpress.org/chetanupare/",
-    "https://dev.to/chetan_upare_fe7108db049e"
+    "https://wordpress.org/plugins/native-content-relationships/",
+    "https://dev.to/chetan_upare_fe7108db049e",
+    "https://orcid.org/0009-0000-6281-6951"
   ]
 }
