@@ -86,6 +86,7 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.75rem,3.5vw,2.5rem
 .row .meta{display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;justify-content:flex-start}
 @media(min-width:640px){.row .meta{justify-content:flex-end;text-align:right}}
 .date{font-family:var(--mono);font-size:.8rem;color:var(--muted);white-space:nowrap}
+@media(max-width:639px){.date{white-space:normal}}
 .stamp{display:inline-flex;align-items:center;font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border:1.5px solid var(--accent);color:var(--accent-ink);border-radius:999px;padding:.3rem .7rem;white-space:nowrap;background:color-mix(in srgb,var(--accent) 8%,transparent)}
 .stamp.review{border-style:dashed;border-color:var(--amber);color:var(--amber);background:var(--amber-bg)}
 .row.review{border-bottom-style:dashed}
