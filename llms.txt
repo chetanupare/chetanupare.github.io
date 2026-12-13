@@ -10,6 +10,7 @@
 - about.me: https://about.me/chetanupare
 - Linktree: https://linktr.ee/chetanupare
 - Contra: https://contra.com/chetanupare
+- Campsite: https://campsite.bio/chetanupare
 - ORCID: https://orcid.org/0009-0000-6281-6951
 - About page: https://chetanupare.github.io/about.html
 
